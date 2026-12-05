@@ -6,7 +6,7 @@ I'm interested in developing sustainable nanomaterials and catalytic systems thr
 
 🔬 Research Interests
 
-Nanomaterials, Heterogeneous Catalysis, Green Chemistry, Biomass Valorization, Electrochemistry, Sustainable Energy
+Nanomaterials, heterogeneous catalysis, biomass valorization, electrochemistry, sustainable energy
 
 💻 Technical Skills
 
