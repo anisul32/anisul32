@@ -18,6 +18,7 @@ Scientific programming with Python; Data visualization and analysis; Research da
 
 🤝 Let's Connect
 
+Email: anisul.acce@gmail.com
+
 LinkedIn: www.linkedin.com/in/anisul-islam-03a245164
 
-Email: anisul.acce@gmail.com
