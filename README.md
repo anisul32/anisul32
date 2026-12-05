@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Anisul Islam 👋
 
-<!--
-**anisul32/anisul32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Research Fellow | Applied Chemistry and Chemical Engineering
 
-Here are some ideas to get you started:
+I'm interested in developing sustainable nanomaterials and catalytic systems through experimental research and computational analysis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔬 Research Interests
+
+Nanomaterials, Heterogeneous Catalysis, Green Chemistry, Biomass Valorization, Electrochemistry, Sustainable Energy
+
+💻 Technical Skills
+
+Programming: Python; Scientific Analysis: X'Pert High Score Plus, Profex, OriginPro, ChemDraw, ImageJ; Characterization: UV-Vis, FTIR, XRD, DLS, GC-MS
+
+📚 Current Learning Goals
+
+Scientific programming with Python; Data visualization and analysis; Research data management
+
+🤝 Let's Connect
+
+LinkedIn: www.linkedin.com/in/anisul-islam-03a245164
+
+Email: anisul.acce@gmail.com
