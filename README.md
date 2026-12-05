@@ -1,4 +1,4 @@
-## Hi, I'm Anisul Islam 👋
+## Hi, I'm Anisul 👋
 
 Research Fellow | Applied Chemistry and Chemical Engineering
 
